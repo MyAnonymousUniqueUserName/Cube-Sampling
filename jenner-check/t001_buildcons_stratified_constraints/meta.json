@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_buildcons_stratified_constraints",
+  "source_file": "Cube.sas",
+  "source_blob_sha": "b35597e7b489976d51128433ceaa2c98cb74c8a3",
+  "source_commit": "96bb3d576f0ef0b36a981a1b0068ff69b0b3f9d2",
+  "notes": "Caller for %BuildCons (the stratified-constraint-building step %Cube() runs before its PROC IML flight phase), exercised against a small 12-unit / 3-stratum population + allocation table adapted from CubeExample.sas's setup pattern (Nunits/Nstrat reduced from 1000/3 to 12/3). Verifies the per-stratum inverse-inclusion-probability constraint columns (Strat_0/Strat_1/Strat_2) are built correctly."
+}

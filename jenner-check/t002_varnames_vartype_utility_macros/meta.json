@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_varnames_vartype_utility_macros",
+  "source_file": "Cube.sas",
+  "source_blob_sha": "b35597e7b489976d51128433ceaa2c98cb74c8a3",
+  "source_commit": "96bb3d576f0ef0b36a981a1b0068ff69b0b3f9d2",
+  "notes": "Caller for the dataset-introspection macros Nobs/VarNames/varType/varExist (Cube.sas), exercised against a small mock unitId/stratId/prob population table matching the shape the real %Cube pipeline uses. all_types comes back blank because varType()'s own ATTRN call uses the attribute name NVAR instead of the documented NVARS - a pre-existing bug in the repo's own macro, preserved faithfully rather than fixed."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T12:00:00Z",
+  "_captured_run_id": "r_92900250caba422fa33b8fabdda5625e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: sample_pop has 6 observations.",
+    "NOTE: sample_pop variables: unitId stratId prob",
+    "NOTE: unitId+prob exist in sample_pop: 1",
+    "NOTE: unitId+nosuchvar exist in sample_pop: 0"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

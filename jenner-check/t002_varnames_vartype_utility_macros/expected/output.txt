@@ -1,0 +1,5 @@
+
+  Obs  n_obs             all_vars  all_types  unitid_exists  missing_var
+-----  -----  -------------------  ---------  -------------  -----------
+    1      6  unitId stratId prob                         1            0
+
